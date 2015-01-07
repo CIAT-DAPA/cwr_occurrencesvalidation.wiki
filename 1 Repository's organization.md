@@ -8,7 +8,7 @@ Generally every folder saves the log's of every event done. Every child folder h
 
 * 1-Import (Folder): In this folder are saved the [logs]() of the process of import. Every file starts with a number which is used for to version by  every attempt of import to the database, later we need add "-" for separated of the [log]() name
 
-* 2-Validation (Folder): This folder contains the logs of every that step was executed in the cross check process. 
+* 2-Validation (Folder): This folder contains the logs of every step that were executed in the cross check process. 
 ## Files ##
 ## ImporterTables ##
 ## Libs ##
