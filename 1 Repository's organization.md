@@ -18,9 +18,17 @@ Generally every folder saves the log's of every event done. Every child folder h
 
 This folder has tools for run the application, however they are not necessary if you download de last release of application and the water database already processed. Those files are for that people can see the tools used in the develop of application. Some files with their description are:
 
-* 
+* Countries.xlsx: List of all countries register in the temporal table for country.
+* land_coast_R.7z: Raster file source from was generate the database for water, land and coast.
+* Map.png: It is a picture of the raster file
+* querys.txt: It is list of queries for create all table neccesary for the application
+* README.txt: It has a short description about metadata of the raster file
+* waterbody.7z: Compressed database for the application can search information
 
 ## ImporterTables ##
+
+This folder contains all source code of application
+
 ## Libs ##
 ## Wiki ##
 
