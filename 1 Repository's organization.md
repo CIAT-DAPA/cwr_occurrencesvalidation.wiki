@@ -31,7 +31,13 @@ This folder contains all source code of application. It is develop with [JDK 8 a
 
 ## Libs ##
 
-In this folder we can find the packages neccesary for develop application. 
+In this folder we can find the packages neccesary for develop application. Those files are included in the release. The files are:
+
+* [json_simple-1.1.jar](https://code.google.com/p/json-simple/)
+* [mysql-connector-java-5.1.20-bin.jar](http://www.mysql.com/products/connector/)
+* [RCaller-2.4-SNAPSHOT.jar](https://code.google.com/p/rcaller/)
+* [sqlite-jdbc-3.8.7.jar](https://bitbucket.org/xerial/sqlite-jdbc)
 
 ## Wiki ##
 
+This folder contains some files neccesary for the wiki
