@@ -12,7 +12,14 @@ Generally every folder saves the log's of every event done. Every child folder h
 
 * 3-RunQuery (Folder): This folder save the logs with errors about of update into database. The name of logs start with a number for the version, continued by "-" and finished with type log
 
+* Source (File): Is the source file processed. Every "Source" file have the same name that the folder
+
 ## Files ##
+
+This folder has tools for run the application, however they are not necessary if you download de last release of application and the water database already processed. Those files are for that people can see the tools used in the develop of application. Some files with their description are:
+
+* 
+
 ## ImporterTables ##
 ## Libs ##
 ## Wiki ##
