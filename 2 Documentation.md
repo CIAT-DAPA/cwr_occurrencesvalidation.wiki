@@ -1,6 +1,6 @@
 ## Summary
 
-This application
+This application are developed with Java 8 and uses some others technology for complement all functions required by the project.
 
 ## Class Diagram
 
