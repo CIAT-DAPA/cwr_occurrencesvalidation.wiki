@@ -30,5 +30,8 @@ This folder has tools for run the application, however they are not necessary if
 This folder contains all source code of application. It is develop with [JDK 8 and Netbeans](http://www.oracle.com/technetwork/articles/javase/jdk-netbeans-jsp-142931.html)
 
 ## Libs ##
+
+In this folder we can find the packages neccesary for develop application. 
+
 ## Wiki ##
 
