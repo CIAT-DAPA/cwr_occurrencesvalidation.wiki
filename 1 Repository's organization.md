@@ -6,7 +6,9 @@ This folder was created for save all history of the files uploaded for the proce
 
 Generally every folder saves the log's of every event done. Every child folder has the next structure
 
-* 1-Import (Folder): In this folder are saved the [log's]() the process of import. 
+* 1-Import (Folder): In this folder are saved the [logs]() of the process of import. Every file starts with a number which is used for to version by  every attempt of import to the database, later we need add "-" for separated of the [log]() name
+
+* 2-Validation (Folder): This folder contains the logs of every that step was executed in the cross check process. 
 ## Files ##
 ## ImporterTables ##
 ## Libs ##
