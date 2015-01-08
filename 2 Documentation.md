@@ -6,7 +6,7 @@ This application are developed with Java 8 and uses some others technology for c
 
 * [MySQL](http://dev.mysql.com/downloads/mysql/)
 * [R](http://www.r-project.org/) 
-* * Taxonstand package for R installed. In the shield of R you can write the next commands for install the package
+    * Taxonstand package for R installed. In the shield of R you can write the next commands for install the package
 ```
 install.packages(Taxonstand);
 ```
