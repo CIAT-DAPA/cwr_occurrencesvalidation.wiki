@@ -2,7 +2,7 @@
 
 This application are developed with Java 8 and uses some others technology for complement all functions required by the project. 
 
-## Dependences
+## Dependencies
 
 * [MySQL](http://dev.mysql.com/downloads/mysql/)
 * [R](http://www.r-project.org/) 
