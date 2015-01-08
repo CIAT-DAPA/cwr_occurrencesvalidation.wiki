@@ -11,10 +11,10 @@ This application are developed with Java 8 and uses some others technology for c
 install.packages(Taxonstand);
 ```
 * The next libs .jar are include in the folder called Libs
-+ [json simple](https://code.google.com/p/json-simple/) 
-+ [mysql jdbc](http://www.mysql.com/products/connector/)
-+ [SQLite jdbc](https://bitbucket.org/xerial/sqlite-jdbc)
-+ [RCaller](https://code.google.com/p/rcaller/)
+    [json simple](https://code.google.com/p/json-simple/) 
+    [mysql jdbc](http://www.mysql.com/products/connector/)
+    [SQLite jdbc](https://bitbucket.org/xerial/sqlite-jdbc)
+    [RCaller](https://code.google.com/p/rcaller/)
 
 ## Class Diagram
 
