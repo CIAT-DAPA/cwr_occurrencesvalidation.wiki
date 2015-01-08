@@ -10,3 +10,9 @@ The application and the libs can be download from the [last release](https://git
 You should have a folder with the application and all dependencies how it:
 ![folder application](https://raw.githubusercontent.com/teamcwrciat/occurrencesvalidation/master/Wiki/rootfolder.png)
 
+Now you can execute the application
+```
+$ java -jar ImporterTables.jar
+```
+
+
