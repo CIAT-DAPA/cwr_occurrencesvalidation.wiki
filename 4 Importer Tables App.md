@@ -8,4 +8,5 @@ The application and the libs can be download from the [last release](https://git
     * Case 2: If you don't have the database file, you would generate it from a raster file. Please note that the file should be built with XLLCORNER and YLLCORNER, otherwise the application cannot calculate good the coordinates. You can see how to build the waterbody database [here]()
 
 You should have a folder with the application and all dependencies how it:
+![folder application](https://raw.githubusercontent.com/teamcwrciat/occurrencesvalidation/master/Wiki/rootfolder.png)
 
