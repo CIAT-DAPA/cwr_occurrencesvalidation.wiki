@@ -34,10 +34,10 @@ See some variables from configuration file and their meaning
 * geocoding_google_url_send_json: Url for Google Maps API in json format. By default is: https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
 * geocoding_google_key: Google Maps API Key for many request
 * geocoding_google_client: Allow client for use key of Google
-* geocoding_database_world: File name of the database of =waterbody.db
-geocoding_database_world_conf=conf
-geocoding_database_world_max_column=99999
-geocoding_database_world_table=waterbody
+* geocoding_database_world: File name of the database of water body. By default is: waterbody.db
+* geocoding_database_world_conf: Table name of configuration into water body database. By default is: conf
+* geocoding_database_world_max_column: Max columns for the every table into water body database. By default is: 99999
+* geocoding_database_world_table: Name of tables that contains values of the world is =waterbody
 geocoding_database_world_earth=1
 tnrs_url_base=http://tnrs.iplantc.org/tnrsm-svc/matchNames?
 taxonstand_rscript_path=C:\Program Files\R\R-3.1.2\bin\Rscript.exe
