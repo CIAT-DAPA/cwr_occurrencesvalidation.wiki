@@ -14,8 +14,3 @@ Now you can execute the application
 ```
 $ java -jar ImporterTables.jar
 ```
-
-# Important
-
-Execute all steps in order
-
