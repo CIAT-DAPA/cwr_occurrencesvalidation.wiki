@@ -37,9 +37,9 @@ See some variables from configuration file and their meaning
 * geocoding_database_world: File name of the database of water body. By default is: waterbody.db
 * geocoding_database_world_conf: Table name of configuration into water body database. By default is: conf
 * geocoding_database_world_max_column: Max columns for the every table into water body database. By default is: 99999
-* geocoding_database_world_table: Name of tables that contains values of the world is =waterbody
-geocoding_database_world_earth=1
-tnrs_url_base=http://tnrs.iplantc.org/tnrsm-svc/matchNames?
-taxonstand_rscript_path=C:\Program Files\R\R-3.1.2\bin\Rscript.exe
-taxonstand_function_name=TPLck
-taxonstand_function_parameters=,corr=TRUE,
+* geocoding_database_world_table: Name of tables that contains values. By default is: waterbody
+* geocoding_database_world_earth: Value for earth, otherwise the application send notification. By default is : 1
+* tnrs_url_base: API's url for TNRS web service. By default is: http://tnrs.iplantc.org/tnrsm-svc/matchNames?
+* taxonstand_rscript_path: Path of R. In windows by default is: C:\Program Files\R\R-3.1.2\bin\Rscript.exe
+* taxonstand_function_name: Name of function in R for use Taxonstand. By default is: TPLck
+* taxonstand_function_parameters: Start parameters for the function of taxonstand. By default is: ,corr=TRUE,
