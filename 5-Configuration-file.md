@@ -25,16 +25,16 @@ See some variables from configuration file and their meaning
 * validation_content_source: List of values allowed in the field source. By default is: G,H
 * validation_content_cult: List of values allowed in the field cult. By default is: weedy,cultivated,wild,null
 * validation_content_origin: List of values allowed in the field origin. By default is: native,non-native,introduced,null
-validation_content_hybrid=0,1,null
-validation_content_ns=N,S,null
-validation_content_ew=E,W,null
-validation_content_regexp_coords=(-)?(\d)+(.(\d)+)?
-geocoding_threshold=1000
-geocoding_google_url_send_xml=https://maps.googleapis.com/maps/api/geocode/xml?sensor=false&
-geocoding_google_url_send_json=https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
-geocoding_google_key=Qcx8oSMdJjJzPgNHcy_91yErynY=
-geocoding_google_client=gme-centrointernacional
-geocoding_database_world=waterbody.db
+* validation_content_hybrid: List of values allowed in the field is_hybrid. By default is: 0,1,null
+* validation_content_ns: List of values allowed in the field ns. By default is: N,S,null
+* validation_content_ew: List of values allowed in the field ew. By default is: E,W,null
+* validation_content_regexp_coords: Regular expression for validate coordinates. By default is: (-)?(\d)+(.(\d)+)?
+* geocoding_threshold: maximum value uncertainty for geocoding. By default is: 1000
+* geocoding_google_url_send_xml: Url for Google Maps API in xml format. By default is:  https://maps.googleapis.com/maps/api/geocode/xml?sensor=false&
+* geocoding_google_url_send_json: Url for Google Maps API in json format. By default is: https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
+* geocoding_google_key: Google Maps API Key for many request
+* geocoding_google_client: Allow client for use key of Google
+* geocoding_database_world: File name of the database of =waterbody.db
 geocoding_database_world_conf=conf
 geocoding_database_world_max_column=99999
 geocoding_database_world_table=waterbody
