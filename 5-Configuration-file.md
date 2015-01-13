@@ -33,7 +33,7 @@ See some variables from configuration file and their meaning
 * geocoding_google_url_send_xml: Url for Google Maps API in xml format. By default is:  https://maps.googleapis.com/maps/api/geocode/xml?sensor=false&
 * geocoding_google_url_send_json: Url for Google Maps API in json format. By default is: https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
 * geocoding_google_key: Google Maps API Key for many request
-* geocoding_google_client: Allow client for use key of Google
+* geocoding_google_client: Client allowed for use of the Google Key
 * geocoding_database_world: File name of the database of water body. By default is: waterbody.db
 * geocoding_database_world_conf: Table name of configuration into water body database. By default is: conf
 * geocoding_database_world_max_column: Max columns for the every table into water body database. By default is: 99999
