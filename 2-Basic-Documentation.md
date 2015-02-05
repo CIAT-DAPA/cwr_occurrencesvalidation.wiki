@@ -1,16 +1,16 @@
 ## Summary
 
-This application are developed with Java 8 and uses some others technology for complement all functions required by the project. 
+This application is developed with Java 8 and in addition uses complementary technology for functions required by the CWR project. 
 
 ## Dependencies
 
 * [MySQL](http://dev.mysql.com/downloads/mysql/)
 * [R](http://www.r-project.org/) 
-    * Taxonstand package for R installed. In the shield of R you can write the next commands for install the package:
+    * Taxonstand package for R installed. In R shield one can write the following commands to install the package:
 ```
 install.packages(Taxonstand);
 ```
-* The next libs .jar are include in the folder called Libs.
+* The following libs .jar are included in the folder called Libs:
     * [json simple](https://code.google.com/p/json-simple/). 
     * [mysql jdbc](http://www.mysql.com/products/connector/).
     * [SQLite jdbc](https://bitbucket.org/xerial/sqlite-jdbc).
