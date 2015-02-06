@@ -11,3 +11,10 @@ When you are executing some process in the application and some records have an 
 ## QUERY_ERROR ##
 
 The application will notify you when there is a problem with the database. This log type will save the SQL query that was attempted in the database, in order to identify the issue with that record.
+
+## REVIEW_DATA ##
+
+Data with updates, changes, and/or other processes appear here in order to be checked if necessary.
+
+
+
