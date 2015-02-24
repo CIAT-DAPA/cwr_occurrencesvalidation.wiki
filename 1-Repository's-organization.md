@@ -11,7 +11,7 @@ This folder has tools used to run the import and cross check application. Howeve
 * README.txt: A short description of metadata of the raster file
 * waterbody.7z: Compressed land_coast database so that the application can search information
 
-## ImporterTables ##
+## OccurrencesValidation ##
 
 This folder contains all source code of the import and cross check application. It is developed with [JDK 8 and Netbeans](http://www.oracle.com/technetwork/articles/javase/jdk-netbeans-jsp-142931.html)
 
