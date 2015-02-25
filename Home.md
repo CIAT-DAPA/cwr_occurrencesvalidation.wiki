@@ -24,6 +24,6 @@ This project is developed by the CIAT ([Centro Internacional de Agricultura Trop
 * [4.4.7 Step 6: Geographic checks coords](https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.4.7-Step-6:-Geographic-checks-coords)
 * [4.4.8 Step 7: Geographic checks georef](https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.4.8-Step-7:-Geographic-checks-georef)
 * [4.5 Run query](https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.5-Run-query)
-* [4.6 Update Files]https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.6-Update-Files)
+* [4.6 Update Files](https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.6-Update-Files)
 * [4.7 Summary](https://github.com/teamcwrciat/occurrencesvalidation/wiki/4.7-Summary)
 * [5 Configuration file](https://github.com/teamcwrciat/occurrencesvalidation/wiki/5-Configuration-file)
