@@ -12,14 +12,18 @@ name = value
 ```
 name = value1,value2,value3
 ```
+* The Dictionary for can traduce should be
+```
+dictionary = value1|translate1,value2|translate2
+```
 
 See some variables from configuration file and their meaning
 
-* curie_server: Database server name
-* curie_schema_base: Database name of information database. By default is: information_schema
-* curie_schema_gapanalysis: Database name in the server. 
-* curie_user: User database
-* curie_password: Password database
+* currie_server: Database server name
+* currie_schema_base: Database name of information database. By default is: information_schema
+* currie_schema_gapanalysis: Database name in the server. 
+* currie_user: User database
+* currie_password: Password database
 * validation_fields_mandatory: List of fields mandatory to review. By default: filename,username,provider_institute_id,field_collected_data,data_public_access,citation,source
 * validation_content_availability: List of values allowed in the field availability. By default: 0,1,null
 * validation_content_source: List of values allowed in the field source. By default: G,H
@@ -29,6 +33,7 @@ See some variables from configuration file and their meaning
 * validation_content_ns: List of values allowed in the field ns. By default: N,S,null
 * validation_content_ew: List of values allowed in the field ew. By default: E,W,null
 * validation_content_regexp_coords: Regular expression to validate coordinates. By default: (-)?(\d)+(.(\d)+)?
+* validation_translate_origin= Dictionary for translate some values of origin_stat
 * geocoding_threshold: maximum value uncertainty for geocoding. By default: 5000
 * geocoding_google_url_send_xml: Url for Google Maps API in xml format. By default:  https://maps.googleapis.com/maps/api/geocode/xml?sensor=false&
 * geocoding_google_url_send_json: Url for Google Maps API in json format. By default: https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
@@ -43,3 +48,5 @@ See some variables from configuration file and their meaning
 * taxonstand_rscript_path: Path of R. In windows by default: C:\Program Files\R\R-3.1.2\bin\Rscript.exe
 * taxonstand_function_name: Name of function in R for using Taxonstand. By default: TPLck
 * taxonstand_function_parameters: Start parameters for the function of taxonstand. By default: ,corr=TRUE,
+* log_ext_review: extension file for data review
+* log_ext_sql: extension file for querys
