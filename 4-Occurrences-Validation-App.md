@@ -13,5 +13,5 @@ The folder with the application and all dependencies should appear like:
 
 Now you can execute the application!
 ```
-$ java -jar ImporterTables.jar
+$ java -jar OccurrencesValidation.jar
 ```
