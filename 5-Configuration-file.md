@@ -50,3 +50,5 @@ See some variables from configuration file and their meaning
 * taxonstand_function_parameters: Start parameters for the function of taxonstand. By default: ,corr=TRUE,
 * log_ext_review: extension file for data review
 * log_ext_sql: extension file for querys
+* summary_fields_values: list of fields for detail every value in summary
+* summary_fields_nulls: list of fields for indicate count of nulls values
