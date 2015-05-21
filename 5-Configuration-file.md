@@ -55,12 +55,12 @@ See some variables from configuration file and their meaning
 * summary_fields_nulls: list of fields for indicate count of nulls values
 * compare_table_name: Table name of the tablo to compare values in the summarys. By default: cwr_occurrences
 * compare_fields: It is a list of fields to compare between both tables, temp and current occurrences. By default: 'final_lat','final_lon','final_country','taxon_final'
-* compare_geographic_fields=final_lat,final_lon,final_country
-compare_taxa_fields=taxon_final,f_x1_genus,f_x1_sp1,f_x1_rank1,f_x1_sp2,f_x1_rank2,f_x1_sp3
-compare_prefix_temporal=t
-compare_prefix_occurrence=o
-origin_stat_database=origin_stat_inventory.db
-origin_stat_database_table=distribution
-origin_stat_native=native
-origin_stat_non-native=introduced
-grin_url_base=http://www.ars-grin.gov/~sbmljw/cgi-bin/tax_dave.pl?
+* compare_geographic_fields: List of the geographic fields to compare. By default final_lat,final_lon,final_country
+* compare_taxa_fields:  List of the taxonomy fields to compare. By default taxon_final,f_x1_genus,f_x1_sp1,f_x1_rank1,f_x1_sp2,f_x1_rank2,f_x1_sp3
+* compare_prefix_temporal: Short name of the temp table for the occurrences. By default: t
+* compare_prefix_occurrence: Short name of the current occurrences. By default: o
+* origin_stat_database: File name of the inventory database. By default: origin_stat_inventory.db
+* origin_stat_database_table: Table name that has information. By default: distribution
+* origin_stat_native: native
+* origin_stat_non-native: introduced
+* grin_url_base: API url of the grin web service. By default: http://www.ars-grin.gov/~sbmljw/cgi-bin/tax_dave.pl?
