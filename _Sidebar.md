@@ -1,0 +1,1 @@
+![Logo](https://github.com/CIAT-DAPA/cwr_occurrencesvalidation/blob/master/Wiki/logo.png)
