@@ -28,3 +28,7 @@ In this folder we can find the packages necessary for developing the upload and 
 ## Wiki ##
 
 This folder contains some files necessary for the wiki
+
+## RScripts ##
+
+This folder contains some scripts in R to help in vertical process how upload, download data from datasource
