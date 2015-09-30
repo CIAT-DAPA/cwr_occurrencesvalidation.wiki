@@ -16,3 +16,13 @@ Now you can execute the application!
 ```
 $ java -jar OccurrencesValidation.jar
 ```
+
+
+## Recommendation ##
+
+This app has been tested in an environment of production with 19 millions of records in a server with the following characteristics:
+
+* CENTOS 7 (GNU/Linux 3.10)
+* 32 GB RAM
+* 24 Cores
+* Java 7
