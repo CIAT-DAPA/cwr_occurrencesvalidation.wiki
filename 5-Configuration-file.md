@@ -64,3 +64,4 @@ See some variables from configuration file and their meaning
 * origin_stat_native: native
 * origin_stat_non-native: introduced
 * grin_url_base: API url of the grin web service. By default: http://www.ars-grin.gov/~sbmljw/cgi-bin/tax_dave.pl?
+* quality_fields: List of fields to check the quality of row
