@@ -18,9 +18,9 @@ $ java -jar OccurrencesValidation.jar
 ```
 
 
-## Recommendation ##
+## Note ##
 
-This app has been tested in an environment of production with 19 millions of records in a server with the following characteristics:
+This app has been built and tested in a production environment of 19 million occurrence records in a server with the following characteristics:
 
 * CENTOS 7 (GNU/Linux 3.10)
 * 32 GB RAM
