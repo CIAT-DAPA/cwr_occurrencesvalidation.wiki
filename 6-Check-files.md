@@ -1,1 +1,1 @@
-Later that you have run any step, you should check the log file and see the information, later fix and update the wrong values into database
+After running any step, check the log file and revise in order to fix and update the wrong values in the database
