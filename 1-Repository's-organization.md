@@ -2,15 +2,15 @@ This project has the following folder list:
 
 ## Files ##
 
-This folder has tools used to run the import and cross check application. However they are not necessary if you download the last release of the application and in addition if the geographic cross check in regard to coordinates in water is already processed. These files exists for visualization of the tools used to develop the application. Some files with their descriptions are:
+This folder has tools used to run the import and cross check application. However they are not necessary if you download the latest release of the application and in addition if the geographic cross check in regard to coordinates in water is already processed. These files exist for visualization of the tools used to develop the application. Some files with their descriptions are:
 
-* SourceCountries.7z: List of all countries registered in the temporal table for country, sourced from UN data.
+* SourceCountries.7z: List of all countries registered in the temporary country table, sourced from UN data.
 * land_coast_R.7z: Raster file used to generate the database segregating water, land and coastal areas
 * Map.png: A picture of the raster file
 * querys.txt: A list of queries used to create all tables necessary for the application
 * README.txt: A short description of metadata of the raster file
 * waterbody.7z: Compressed land_coast database so that the application can search information
-* origin_stat_inventory.7z: Compressed inventory database that can search the origin of every taxon 
+* origin_stat_inventory.7z: Compressed inventory database that can search the origin status (native, non-native) of taxa 
 
 ## OccurrencesValidation ##
 
@@ -18,7 +18,7 @@ This folder contains all source code of the import and cross check application. 
 
 ## Libs ##
 
-In this folder we can find the packages necessary for developing the upload and cross check application. These files are included in the release:
+This folder contains the packages necessary for developing the upload and cross check application. These files are included in the release:
 
 * [json_simple-1.1.jar](https://code.google.com/p/json-simple/)
 * [mysql-connector-java-5.1.20-bin.jar](http://www.mysql.com/products/connector/)
@@ -31,4 +31,4 @@ This folder contains some files necessary for the wiki
 
 ## RScripts ##
 
-This folder contains some scripts in R to help in vertical process how upload, download data from datasource
+This folder contains some scripts in R to help in the vertical process of uploading and downloading data from datasource
