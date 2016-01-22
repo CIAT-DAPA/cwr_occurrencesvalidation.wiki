@@ -17,7 +17,7 @@ name = value1,value2,value3
 dictionary = value1|translate1,value2|translate2
 ```
 
-See some variables from configuration file and their meaning
+See some variables from configuration file and their meaning:
 
 * currie_server: Database server name
 * currie_schema_base: Database name of information database. By default is: information_schema
@@ -27,14 +27,14 @@ See some variables from configuration file and their meaning
 * currie_table_countries: Table name of the table for the temp countries 
 * currie_user: User database
 * currie_password: Password database
-* validation_fields_mandatory: List of fields mandatory to review. By default: filename,username,provider_institute_id,field_collected_data,data_public_access,citation,source
-* validation_fields_content: List of the fields to review content. By default: availability@0,1,null|source@G,H|is_hybrid@0,1,null
-* validation_content_cult: List of values allowed in the field cult. By default: weedy,cultivated,wild,null
-* validation_content_origin: List of values allowed in the field origin. By default: native,naturalised,naturalized,non-native,introduced,null
+* validation_fields_mandatory: List of fields mandatory to review. By default: filename, username, provider_institute_id, field_collected_data, data_public_access, citation, source
+* validation_fields_content: List of the fields to review content. By default: availability@0,1,null|, source@G,H, is_hybrid@0,1,null
+* validation_content_cult: List of values allowed in the field cult. By default: weedy, cultivated, wild, null
+* validation_content_origin: List of values allowed in the field origin. By default: native, naturalised, naturalized, non-native, introduced, null
 * validation_content_ns: List of values allowed in the field ns. By default: N,n,S,s,null
 * validation_content_ew: List of values allowed in the field ew. By default: E,e,W,w,null
 * validation_content_regexp_coords: Regular expression to validate coordinates. By default: (-)?(\d)+(.(\d)+)?
-* validation_translate_origin= Dictionary for translate some values of origin_stat
+* validation_translate_origin= Dictionary to translate some values of origin_stat
 * geocoding_threshold: maximum value uncertainty for geocoding. By default: 5000
 * geocoding_google_url_send_xml: Url for Google Maps API in xml format. By default:  https://maps.googleapis.com/maps/api/geocode/xml?sensor=false&
 * geocoding_google_url_send_json: Url for Google Maps API in json format. By default: https://maps.googleapis.com/maps/api/geocode/json?sensor=true&
@@ -54,9 +54,9 @@ See some variables from configuration file and their meaning
 * summary_fields_values: list of fields for detail every value in summary
 * summary_fields_nulls: list of fields for indicate count of nulls values
 * compare_table_name: Table name of the tablo to compare values in the summarys. By default: cwr_occurrences
-* compare_fields: It is a list of fields to compare between both tables, temp and current occurrences. By default: 'final_lat','final_lon','final_country','taxon_final'
-* compare_geographic_fields: List of the geographic fields to compare. By default final_lat,final_lon,final_country
-* compare_taxa_fields:  List of the taxonomy fields to compare. By default taxon_final,f_x1_genus,f_x1_sp1,f_x1_rank1,f_x1_sp2,f_x1_rank2,f_x1_sp3
+* compare_fields: It is a list of fields to compare between both tables, temp and current occurrences. By default: 'final_lat', 'final_lon', 'final_country', 'taxon_final'
+* compare_geographic_fields: List of the geographic fields to compare. By default final_lat, final_lon, final_country
+* compare_taxa_fields:  List of the taxonomy fields to compare. By default taxon_final, f_x1_genus, f_x1_sp1, f_x1_rank1, f_x1_sp2, f_x1_rank2, f_x1_sp3
 * compare_prefix_temporal: Short name of the temp table for the occurrences. By default: t
 * compare_prefix_occurrence: Short name of the current occurrences. By default: o
 * origin_stat_database: File name of the inventory database. By default: origin_stat_inventory.db
