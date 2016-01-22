@@ -1,4 +1,4 @@
-The application and the libs can be download from the [last release](https://github.com/teamcwrciat/occurrencesvalidation/releases), however the following is important to note:
+The application and the libs can be download from the [latest release](https://github.com/teamcwrciat/occurrencesvalidation/releases), however the following is important to note:
 
 * The occurrences, countries and metadata are saved into a database of [My Sql](http://dev.mysql.com/downloads/mysql/) 
     * The Scripts for the tables are in the folder called Files
@@ -12,7 +12,7 @@ The folder with the application and all dependencies should appear like:
 
 ![folder application](https://raw.githubusercontent.com/teamcwrciat/occurrencesvalidation/master/Wiki/rootfolder.png)
 
-Now you can execute the application!
+Now you can run the application!
 ```
 $ java -jar OccurrencesValidation.jar
 ```
